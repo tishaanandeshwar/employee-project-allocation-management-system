@@ -1,0 +1,8 @@
+{
+  "name": "Skill Match AI",
+  "description": "AI-Based Employee Skill Matching and Project Allocation System",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
